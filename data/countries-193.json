@@ -1,0 +1,1160 @@
+[
+  {
+    "name": "Afghanistan",
+    "iso2": "AF",
+    "flag": "🇦🇫",
+    "capital": "Kabul"
+  },
+  {
+    "name": "Albania",
+    "iso2": "AL",
+    "flag": "🇦🇱",
+    "capital": "Tirana"
+  },
+  {
+    "name": "Algeria",
+    "iso2": "DZ",
+    "flag": "🇩🇿",
+    "capital": "Algiers"
+  },
+  {
+    "name": "Andorra",
+    "iso2": "AD",
+    "flag": "🇦🇩",
+    "capital": "Andorra la Vella"
+  },
+  {
+    "name": "Angola",
+    "iso2": "AO",
+    "flag": "🇦🇴",
+    "capital": "Luanda"
+  },
+  {
+    "name": "Antigua and Barbuda",
+    "iso2": "AG",
+    "flag": "🇦🇬",
+    "capital": "St. John's"
+  },
+  {
+    "name": "Argentina",
+    "iso2": "AR",
+    "flag": "🇦🇷",
+    "capital": "Buenos Aires"
+  },
+  {
+    "name": "Armenia",
+    "iso2": "AM",
+    "flag": "🇦🇲",
+    "capital": "Yerevan"
+  },
+  {
+    "name": "Australia",
+    "iso2": "AU",
+    "flag": "🇦🇺",
+    "capital": "Canberra"
+  },
+  {
+    "name": "Austria",
+    "iso2": "AT",
+    "flag": "🇦🇹",
+    "capital": "Vienna"
+  },
+  {
+    "name": "Azerbaijan",
+    "iso2": "AZ",
+    "flag": "🇦🇿",
+    "capital": "Baku"
+  },
+  {
+    "name": "Bahrain",
+    "iso2": "BH",
+    "flag": "🇧🇭",
+    "capital": "Manama"
+  },
+  {
+    "name": "Bangladesh",
+    "iso2": "BD",
+    "flag": "🇧🇩",
+    "capital": "Dhaka"
+  },
+  {
+    "name": "Barbados",
+    "iso2": "BB",
+    "flag": "🇧🇧",
+    "capital": "Bridgetown"
+  },
+  {
+    "name": "Belarus",
+    "iso2": "BY",
+    "flag": "🇧🇾",
+    "capital": "Minsk"
+  },
+  {
+    "name": "Belgium",
+    "iso2": "BE",
+    "flag": "🇧🇪",
+    "capital": "Brussels"
+  },
+  {
+    "name": "Belize",
+    "iso2": "BZ",
+    "flag": "🇧🇿",
+    "capital": "Belmopan"
+  },
+  {
+    "name": "Benin",
+    "iso2": "BJ",
+    "flag": "🇧🇯",
+    "capital": "Porto-Novo"
+  },
+  {
+    "name": "Bhutan",
+    "iso2": "BT",
+    "flag": "🇧🇹",
+    "capital": "Thimphu"
+  },
+  {
+    "name": "Bolivia",
+    "iso2": "BO",
+    "flag": "🇧🇴",
+    "capital": "La Paz"
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "iso2": "BA",
+    "flag": "🇧🇦",
+    "capital": "Sarajevo"
+  },
+  {
+    "name": "Botswana",
+    "iso2": "BW",
+    "flag": "🇧🇼",
+    "capital": "Gaborone"
+  },
+  {
+    "name": "Brazil",
+    "iso2": "BR",
+    "flag": "🇧🇷",
+    "capital": "Brasília"
+  },
+  {
+    "name": "Brunei",
+    "iso2": "BN",
+    "flag": "🇧🇳",
+    "capital": "Bandar Seri Begawan"
+  },
+  {
+    "name": "Bulgaria",
+    "iso2": "BG",
+    "flag": "🇧🇬",
+    "capital": "Sofia"
+  },
+  {
+    "name": "Burkina Faso",
+    "iso2": "BF",
+    "flag": "🇧🇫",
+    "capital": "Ouagadougou"
+  },
+  {
+    "name": "Burundi",
+    "iso2": "BI",
+    "flag": "🇧🇮",
+    "capital": "Gitega"
+  },
+  {
+    "name": "Cambodia",
+    "iso2": "KH",
+    "flag": "🇰🇭",
+    "capital": "Phnom Penh"
+  },
+  {
+    "name": "Cameroon",
+    "iso2": "CM",
+    "flag": "🇨🇲",
+    "capital": "Yaoundé"
+  },
+  {
+    "name": "Canada",
+    "iso2": "CA",
+    "flag": "🇨🇦",
+    "capital": "Ottawa"
+  },
+  {
+    "name": "Cape Verde",
+    "iso2": "CV",
+    "flag": "🇨🇻",
+    "capital": "Praia"
+  },
+  {
+    "name": "Central African Republic",
+    "iso2": "CF",
+    "flag": "🇨🇫",
+    "capital": "Bangui"
+  },
+  {
+    "name": "Chad",
+    "iso2": "TD",
+    "flag": "🇹🇩",
+    "capital": "N'Djamena"
+  },
+  {
+    "name": "Chile",
+    "iso2": "CL",
+    "flag": "🇨🇱",
+    "capital": "Santiago"
+  },
+  {
+    "name": "Colombia",
+    "iso2": "CO",
+    "flag": "🇨🇴",
+    "capital": "Bogotá"
+  },
+  {
+    "name": "Comoros",
+    "iso2": "KM",
+    "flag": "🇰🇲",
+    "capital": "Moroni"
+  },
+  {
+    "name": "Costa Rica",
+    "iso2": "CR",
+    "flag": "🇨🇷",
+    "capital": "San José"
+  },
+  {
+    "name": "Croatia",
+    "iso2": "HR",
+    "flag": "🇭🇷",
+    "capital": "Zagreb"
+  },
+  {
+    "name": "Cuba",
+    "iso2": "CU",
+    "flag": "🇨🇺",
+    "capital": "Havana"
+  },
+  {
+    "name": "Cyprus",
+    "iso2": "CY",
+    "flag": "🇨🇾",
+    "capital": "Nicosia"
+  },
+  {
+    "name": "Czech Republic",
+    "iso2": "CZ",
+    "flag": "🇨🇿",
+    "capital": "Prague"
+  },
+  {
+    "name": "Democratic Republic of the Congo",
+    "iso2": "CD",
+    "flag": "🇨🇩",
+    "capital": "Kinshasa"
+  },
+  {
+    "name": "Djibouti",
+    "iso2": "DJ",
+    "flag": "🇩🇯",
+    "capital": "Djibouti"
+  },
+  {
+    "name": "Dominica",
+    "iso2": "DM",
+    "flag": "🇩🇲",
+    "capital": "Roseau"
+  },
+  {
+    "name": "Dominican Republic",
+    "iso2": "DO",
+    "flag": "🇩🇴",
+    "capital": "Santo Domingo"
+  },
+  {
+    "name": "Ecuador",
+    "iso2": "EC",
+    "flag": "🇪🇨",
+    "capital": "Quito"
+  },
+  {
+    "name": "Egypt",
+    "iso2": "EG",
+    "flag": "🇪🇬",
+    "capital": "Cairo"
+  },
+  {
+    "name": "El Salvador",
+    "iso2": "SV",
+    "flag": "🇸🇻",
+    "capital": "San Salvador"
+  },
+  {
+    "name": "Equatorial Guinea",
+    "iso2": "GQ",
+    "flag": "🇬🇶",
+    "capital": "Ciudad de la Paz"
+  },
+  {
+    "name": "Eritrea",
+    "iso2": "ER",
+    "flag": "🇪🇷",
+    "capital": "Asmara"
+  },
+  {
+    "name": "Estonia",
+    "iso2": "EE",
+    "flag": "🇪🇪",
+    "capital": "Tallinn"
+  },
+  {
+    "name": "Eswatini",
+    "iso2": "SZ",
+    "flag": "🇸🇿",
+    "capital": "Mbabane"
+  },
+  {
+    "name": "Ethiopia",
+    "iso2": "ET",
+    "flag": "🇪🇹",
+    "capital": "Addis Ababa"
+  },
+  {
+    "name": "Federated States of Micronesia",
+    "iso2": "FM",
+    "flag": "🇫🇲",
+    "capital": "Palikir"
+  },
+  {
+    "name": "Fiji",
+    "iso2": "FJ",
+    "flag": "🇫🇯",
+    "capital": "Suva"
+  },
+  {
+    "name": "Finland",
+    "iso2": "FI",
+    "flag": "🇫🇮",
+    "capital": "Helsinki"
+  },
+  {
+    "name": "France",
+    "iso2": "FR",
+    "flag": "🇫🇷",
+    "capital": "Paris"
+  },
+  {
+    "name": "Gabon",
+    "iso2": "GA",
+    "flag": "🇬🇦",
+    "capital": "Libreville"
+  },
+  {
+    "name": "Georgia",
+    "iso2": "GE",
+    "flag": "🇬🇪",
+    "capital": "Tbilisi"
+  },
+  {
+    "name": "Germany",
+    "iso2": "DE",
+    "flag": "🇩🇪",
+    "capital": "Berlin"
+  },
+  {
+    "name": "Ghana",
+    "iso2": "GH",
+    "flag": "🇬🇭",
+    "capital": "Accra"
+  },
+  {
+    "name": "Greece",
+    "iso2": "GR",
+    "flag": "🇬🇷",
+    "capital": "Athens"
+  },
+  {
+    "name": "Grenada",
+    "iso2": "GD",
+    "flag": "🇬🇩",
+    "capital": "St. George's"
+  },
+  {
+    "name": "Guatemala",
+    "iso2": "GT",
+    "flag": "🇬🇹",
+    "capital": "Guatemala City"
+  },
+  {
+    "name": "Guinea",
+    "iso2": "GN",
+    "flag": "🇬🇳",
+    "capital": "Conakry"
+  },
+  {
+    "name": "Guinea-Bissau",
+    "iso2": "GW",
+    "flag": "🇬🇼",
+    "capital": "Bissau"
+  },
+  {
+    "name": "Guyana",
+    "iso2": "GY",
+    "flag": "🇬🇾",
+    "capital": "Georgetown"
+  },
+  {
+    "name": "Haiti",
+    "iso2": "HT",
+    "flag": "🇭🇹",
+    "capital": "Port-au-Prince"
+  },
+  {
+    "name": "Honduras",
+    "iso2": "HN",
+    "flag": "🇭🇳",
+    "capital": "Tegucigalpa"
+  },
+  {
+    "name": "Hungary",
+    "iso2": "HU",
+    "flag": "🇭🇺",
+    "capital": "Budapest"
+  },
+  {
+    "name": "Iceland",
+    "iso2": "IS",
+    "flag": "🇮🇸",
+    "capital": "Reykjavík"
+  },
+  {
+    "name": "India",
+    "iso2": "IN",
+    "flag": "🇮🇳",
+    "capital": "New Delhi"
+  },
+  {
+    "name": "Indonesia",
+    "iso2": "ID",
+    "flag": "🇮🇩",
+    "capital": "Jakarta"
+  },
+  {
+    "name": "Iran",
+    "iso2": "IR",
+    "flag": "🇮🇷",
+    "capital": "Tehran"
+  },
+  {
+    "name": "Iraq",
+    "iso2": "IQ",
+    "flag": "🇮🇶",
+    "capital": "Baghdad"
+  },
+  {
+    "name": "Ireland",
+    "iso2": "IE",
+    "flag": "🇮🇪",
+    "capital": "Dublin"
+  },
+  {
+    "name": "Israel",
+    "iso2": "IL",
+    "flag": "🇮🇱",
+    "capital": "Jerusalem"
+  },
+  {
+    "name": "Italy",
+    "iso2": "IT",
+    "flag": "🇮🇹",
+    "capital": "Rome"
+  },
+  {
+    "name": "Ivory Coast",
+    "iso2": "CI",
+    "flag": "🇨🇮",
+    "capital": "Yamoussoukro"
+  },
+  {
+    "name": "Jamaica",
+    "iso2": "JM",
+    "flag": "🇯🇲",
+    "capital": "Kingston"
+  },
+  {
+    "name": "Japan",
+    "iso2": "JP",
+    "flag": "🇯🇵",
+    "capital": "Tokyo"
+  },
+  {
+    "name": "Jordan",
+    "iso2": "JO",
+    "flag": "🇯🇴",
+    "capital": "Amman"
+  },
+  {
+    "name": "Kazakhstan",
+    "iso2": "KZ",
+    "flag": "🇰🇿",
+    "capital": "Astana"
+  },
+  {
+    "name": "Kenya",
+    "iso2": "KE",
+    "flag": "🇰🇪",
+    "capital": "Nairobi"
+  },
+  {
+    "name": "Kingdom of the Netherlands",
+    "iso2": "NL",
+    "flag": "🇳🇱",
+    "capital": "Amsterdam"
+  },
+  {
+    "name": "Kiribati",
+    "iso2": "KI",
+    "flag": "🇰🇮",
+    "capital": "South Tarawa"
+  },
+  {
+    "name": "Kuwait",
+    "iso2": "KW",
+    "flag": "🇰🇼",
+    "capital": "Kuwait City"
+  },
+  {
+    "name": "Kyrgyzstan",
+    "iso2": "KG",
+    "flag": "🇰🇬",
+    "capital": "Bishkek"
+  },
+  {
+    "name": "Laos",
+    "iso2": "LA",
+    "flag": "🇱🇦",
+    "capital": "Vientiane"
+  },
+  {
+    "name": "Latvia",
+    "iso2": "LV",
+    "flag": "🇱🇻",
+    "capital": "Riga"
+  },
+  {
+    "name": "Lebanon",
+    "iso2": "LB",
+    "flag": "🇱🇧",
+    "capital": "Beirut"
+  },
+  {
+    "name": "Lesotho",
+    "iso2": "LS",
+    "flag": "🇱🇸",
+    "capital": "Maseru"
+  },
+  {
+    "name": "Liberia",
+    "iso2": "LR",
+    "flag": "🇱🇷",
+    "capital": "Monrovia"
+  },
+  {
+    "name": "Libya",
+    "iso2": "LY",
+    "flag": "🇱🇾",
+    "capital": "Tripoli"
+  },
+  {
+    "name": "Liechtenstein",
+    "iso2": "LI",
+    "flag": "🇱🇮",
+    "capital": "Vaduz"
+  },
+  {
+    "name": "Lithuania",
+    "iso2": "LT",
+    "flag": "🇱🇹",
+    "capital": "Vilnius"
+  },
+  {
+    "name": "Luxembourg",
+    "iso2": "LU",
+    "flag": "🇱🇺",
+    "capital": "Luxembourg"
+  },
+  {
+    "name": "Madagascar",
+    "iso2": "MG",
+    "flag": "🇲🇬",
+    "capital": "Antananarivo"
+  },
+  {
+    "name": "Malawi",
+    "iso2": "MW",
+    "flag": "🇲🇼",
+    "capital": "Lilongwe"
+  },
+  {
+    "name": "Malaysia",
+    "iso2": "MY",
+    "flag": "🇲🇾",
+    "capital": "Kuala Lumpur"
+  },
+  {
+    "name": "Maldives",
+    "iso2": "MV",
+    "flag": "🇲🇻",
+    "capital": "Malé"
+  },
+  {
+    "name": "Mali",
+    "iso2": "ML",
+    "flag": "🇲🇱",
+    "capital": "Bamako"
+  },
+  {
+    "name": "Malta",
+    "iso2": "MT",
+    "flag": "🇲🇹",
+    "capital": "Valletta"
+  },
+  {
+    "name": "Marshall Islands",
+    "iso2": "MH",
+    "flag": "🇲🇭",
+    "capital": "Majuro"
+  },
+  {
+    "name": "Mauritania",
+    "iso2": "MR",
+    "flag": "🇲🇷",
+    "capital": "Nouakchott"
+  },
+  {
+    "name": "Mauritius",
+    "iso2": "MU",
+    "flag": "🇲🇺",
+    "capital": "Port Louis"
+  },
+  {
+    "name": "Mexico",
+    "iso2": "MX",
+    "flag": "🇲🇽",
+    "capital": "Mexico City"
+  },
+  {
+    "name": "Moldova",
+    "iso2": "MD",
+    "flag": "🇲🇩",
+    "capital": "Chișinău"
+  },
+  {
+    "name": "Monaco",
+    "iso2": "MC",
+    "flag": "🇲🇨",
+    "capital": "Monaco"
+  },
+  {
+    "name": "Mongolia",
+    "iso2": "MN",
+    "flag": "🇲🇳",
+    "capital": "Ulaanbaatar"
+  },
+  {
+    "name": "Montenegro",
+    "iso2": "ME",
+    "flag": "🇲🇪",
+    "capital": "Podgorica"
+  },
+  {
+    "name": "Morocco",
+    "iso2": "MA",
+    "flag": "🇲🇦",
+    "capital": "Rabat"
+  },
+  {
+    "name": "Mozambique",
+    "iso2": "MZ",
+    "flag": "🇲🇿",
+    "capital": "Maputo"
+  },
+  {
+    "name": "Myanmar",
+    "iso2": "MM",
+    "flag": "🇲🇲",
+    "capital": "Naypyidaw"
+  },
+  {
+    "name": "Namibia",
+    "iso2": "NA",
+    "flag": "🇳🇦",
+    "capital": "Windhoek"
+  },
+  {
+    "name": "Nauru",
+    "iso2": "NR",
+    "flag": "🇳🇷",
+    "capital": "Yaren District"
+  },
+  {
+    "name": "Nepal",
+    "iso2": "NP",
+    "flag": "🇳🇵",
+    "capital": "Kathmandu"
+  },
+  {
+    "name": "New Zealand",
+    "iso2": "NZ",
+    "flag": "🇳🇿",
+    "capital": "Wellington"
+  },
+  {
+    "name": "Nicaragua",
+    "iso2": "NI",
+    "flag": "🇳🇮",
+    "capital": "Managua"
+  },
+  {
+    "name": "Niger",
+    "iso2": "NE",
+    "flag": "🇳🇪",
+    "capital": "Niamey"
+  },
+  {
+    "name": "Nigeria",
+    "iso2": "NG",
+    "flag": "🇳🇬",
+    "capital": "Abuja"
+  },
+  {
+    "name": "North Korea",
+    "iso2": "KP",
+    "flag": "🇰🇵",
+    "capital": "Pyongyang"
+  },
+  {
+    "name": "North Macedonia",
+    "iso2": "MK",
+    "flag": "🇲🇰",
+    "capital": "Skopje"
+  },
+  {
+    "name": "Norway",
+    "iso2": "NO",
+    "flag": "🇳🇴",
+    "capital": "Q585"
+  },
+  {
+    "name": "Oman",
+    "iso2": "OM",
+    "flag": "🇴🇲",
+    "capital": "Muscat"
+  },
+  {
+    "name": "Pakistan",
+    "iso2": "PK",
+    "flag": "🇵🇰",
+    "capital": "Islamabad"
+  },
+  {
+    "name": "Palau",
+    "iso2": "PW",
+    "flag": "🇵🇼",
+    "capital": "Ngerulmud"
+  },
+  {
+    "name": "Panama",
+    "iso2": "PA",
+    "flag": "🇵🇦",
+    "capital": "Panama City"
+  },
+  {
+    "name": "Papua New Guinea",
+    "iso2": "PG",
+    "flag": "🇵🇬",
+    "capital": "Port Moresby"
+  },
+  {
+    "name": "Paraguay",
+    "iso2": "PY",
+    "flag": "🇵🇾",
+    "capital": "Asunción"
+  },
+  {
+    "name": "People's Republic of China",
+    "iso2": "CN",
+    "flag": "🇨🇳",
+    "capital": "Beijing"
+  },
+  {
+    "name": "Peru",
+    "iso2": "PE",
+    "flag": "🇵🇪",
+    "capital": "Lima"
+  },
+  {
+    "name": "Philippines",
+    "iso2": "PH",
+    "flag": "🇵🇭",
+    "capital": "Manila"
+  },
+  {
+    "name": "Poland",
+    "iso2": "PL",
+    "flag": "🇵🇱",
+    "capital": "Warsaw"
+  },
+  {
+    "name": "Portugal",
+    "iso2": "PT",
+    "flag": "🇵🇹",
+    "capital": "Lisbon"
+  },
+  {
+    "name": "Qatar",
+    "iso2": "QA",
+    "flag": "🇶🇦",
+    "capital": "Doha"
+  },
+  {
+    "name": "Republic of the Congo",
+    "iso2": "CG",
+    "flag": "🇨🇬",
+    "capital": "Brazzaville"
+  },
+  {
+    "name": "Romania",
+    "iso2": "RO",
+    "flag": "🇷🇴",
+    "capital": "Bucharest"
+  },
+  {
+    "name": "Russia",
+    "iso2": "RU",
+    "flag": "🇷🇺",
+    "capital": "Moscow"
+  },
+  {
+    "name": "Rwanda",
+    "iso2": "RW",
+    "flag": "🇷🇼",
+    "capital": "Kigali"
+  },
+  {
+    "name": "Saint Kitts and Nevis",
+    "iso2": "KN",
+    "flag": "🇰🇳",
+    "capital": "Basseterre"
+  },
+  {
+    "name": "Saint Lucia",
+    "iso2": "LC",
+    "flag": "🇱🇨",
+    "capital": "Castries"
+  },
+  {
+    "name": "Saint Vincent and the Grenadines",
+    "iso2": "VC",
+    "flag": "🇻🇨",
+    "capital": "Kingstown"
+  },
+  {
+    "name": "Samoa",
+    "iso2": "WS",
+    "flag": "🇼🇸",
+    "capital": "Apia"
+  },
+  {
+    "name": "San Marino",
+    "iso2": "SM",
+    "flag": "🇸🇲",
+    "capital": "San Marino"
+  },
+  {
+    "name": "São Tomé and Príncipe",
+    "iso2": "ST",
+    "flag": "🇸🇹",
+    "capital": "São Tomé"
+  },
+  {
+    "name": "Saudi Arabia",
+    "iso2": "SA",
+    "flag": "🇸🇦",
+    "capital": "Riyadh"
+  },
+  {
+    "name": "Senegal",
+    "iso2": "SN",
+    "flag": "🇸🇳",
+    "capital": "Dakar"
+  },
+  {
+    "name": "Serbia",
+    "iso2": "RS",
+    "flag": "🇷🇸",
+    "capital": "Belgrade"
+  },
+  {
+    "name": "Seychelles",
+    "iso2": "SC",
+    "flag": "🇸🇨",
+    "capital": "Victoria"
+  },
+  {
+    "name": "Sierra Leone",
+    "iso2": "SL",
+    "flag": "🇸🇱",
+    "capital": "Freetown"
+  },
+  {
+    "name": "Singapore",
+    "iso2": "SG",
+    "flag": "🇸🇬",
+    "capital": "Singapore"
+  },
+  {
+    "name": "Slovakia",
+    "iso2": "SK",
+    "flag": "🇸🇰",
+    "capital": "Bratislava"
+  },
+  {
+    "name": "Slovenia",
+    "iso2": "SI",
+    "flag": "🇸🇮",
+    "capital": "Ljubljana"
+  },
+  {
+    "name": "Solomon Islands",
+    "iso2": "SB",
+    "flag": "🇸🇧",
+    "capital": "Honiara"
+  },
+  {
+    "name": "Somalia",
+    "iso2": "SO",
+    "flag": "🇸🇴",
+    "capital": "Mogadishu"
+  },
+  {
+    "name": "South Africa",
+    "iso2": "ZA",
+    "flag": "🇿🇦",
+    "capital": "Pretoria"
+  },
+  {
+    "name": "South Korea",
+    "iso2": "KR",
+    "flag": "🇰🇷",
+    "capital": "Seoul"
+  },
+  {
+    "name": "South Sudan",
+    "iso2": "SS",
+    "flag": "🇸🇸",
+    "capital": "Juba"
+  },
+  {
+    "name": "Spain",
+    "iso2": "ES",
+    "flag": "🇪🇸",
+    "capital": "Madrid"
+  },
+  {
+    "name": "Sri Lanka",
+    "iso2": "LK",
+    "flag": "🇱🇰",
+    "capital": "Colombo"
+  },
+  {
+    "name": "Sudan",
+    "iso2": "SD",
+    "flag": "🇸🇩",
+    "capital": "Khartoum"
+  },
+  {
+    "name": "Suriname",
+    "iso2": "SR",
+    "flag": "🇸🇷",
+    "capital": "Paramaribo"
+  },
+  {
+    "name": "Sweden",
+    "iso2": "SE",
+    "flag": "🇸🇪",
+    "capital": "Stockholm"
+  },
+  {
+    "name": "Switzerland",
+    "iso2": "CH",
+    "flag": "🇨🇭",
+    "capital": "Bern"
+  },
+  {
+    "name": "Syria",
+    "iso2": "SY",
+    "flag": "🇸🇾",
+    "capital": "Damascus"
+  },
+  {
+    "name": "Taiwan",
+    "iso2": "TW",
+    "flag": "🇹🇼",
+    "capital": "Taipei"
+  },
+  {
+    "name": "Tajikistan",
+    "iso2": "TJ",
+    "flag": "🇹🇯",
+    "capital": "Dushanbe"
+  },
+  {
+    "name": "Tanzania",
+    "iso2": "TZ",
+    "flag": "🇹🇿",
+    "capital": "Dodoma"
+  },
+  {
+    "name": "Thailand",
+    "iso2": "TH",
+    "flag": "🇹🇭",
+    "capital": "Bangkok"
+  },
+  {
+    "name": "The Bahamas",
+    "iso2": "BS",
+    "flag": "🇧🇸",
+    "capital": "Nassau"
+  },
+  {
+    "name": "The Gambia",
+    "iso2": "GM",
+    "flag": "🇬🇲",
+    "capital": "Banjul"
+  },
+  {
+    "name": "Timor-Leste",
+    "iso2": "TL",
+    "flag": "🇹🇱",
+    "capital": "Dili"
+  },
+  {
+    "name": "Togo",
+    "iso2": "TG",
+    "flag": "🇹🇬",
+    "capital": "Lomé"
+  },
+  {
+    "name": "Tonga",
+    "iso2": "TO",
+    "flag": "🇹🇴",
+    "capital": "Nukuʻalofa"
+  },
+  {
+    "name": "Trinidad and Tobago",
+    "iso2": "TT",
+    "flag": "🇹🇹",
+    "capital": "Port of Spain"
+  },
+  {
+    "name": "Tunisia",
+    "iso2": "TN",
+    "flag": "🇹🇳",
+    "capital": "Tunis"
+  },
+  {
+    "name": "Turkey",
+    "iso2": "TR",
+    "flag": "🇹🇷",
+    "capital": "Ankara"
+  },
+  {
+    "name": "Turkmenistan",
+    "iso2": "TM",
+    "flag": "🇹🇲",
+    "capital": "Ashgabat"
+  },
+  {
+    "name": "Tuvalu",
+    "iso2": "TV",
+    "flag": "🇹🇻",
+    "capital": "Funafuti"
+  },
+  {
+    "name": "Uganda",
+    "iso2": "UG",
+    "flag": "🇺🇬",
+    "capital": "Kampala"
+  },
+  {
+    "name": "Ukraine",
+    "iso2": "UA",
+    "flag": "🇺🇦",
+    "capital": "Kyiv"
+  },
+  {
+    "name": "United Arab Emirates",
+    "iso2": "AE",
+    "flag": "🇦🇪",
+    "capital": "Abu Dhabi"
+  },
+  {
+    "name": "United Kingdom",
+    "iso2": "GB",
+    "flag": "🇬🇧",
+    "capital": "London"
+  },
+  {
+    "name": "United States",
+    "iso2": "US",
+    "flag": "🇺🇸",
+    "capital": "Washington, D.C."
+  },
+  {
+    "name": "Uruguay",
+    "iso2": "UY",
+    "flag": "🇺🇾",
+    "capital": "Montevideo"
+  },
+  {
+    "name": "Uzbekistan",
+    "iso2": "UZ",
+    "flag": "🇺🇿",
+    "capital": "Tashkent"
+  },
+  {
+    "name": "Vanuatu",
+    "iso2": "VU",
+    "flag": "🇻🇺",
+    "capital": "Port Vila"
+  },
+  {
+    "name": "Venezuela",
+    "iso2": "VE",
+    "flag": "🇻🇪",
+    "capital": "Caracas"
+  },
+  {
+    "name": "Vietnam",
+    "iso2": "VN",
+    "flag": "🇻🇳",
+    "capital": "Hanoi"
+  },
+  {
+    "name": "Yemen",
+    "iso2": "YE",
+    "flag": "🇾🇪",
+    "capital": "Sanaa"
+  },
+  {
+    "name": "Zambia",
+    "iso2": "ZM",
+    "flag": "🇿🇲",
+    "capital": "Lusaka"
+  },
+  {
+    "name": "Zimbabwe",
+    "iso2": "ZW",
+    "flag": "🇿🇼",
+    "capital": "Harare"
+  }
+]

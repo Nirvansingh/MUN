@@ -5,7 +5,8 @@ export function performSearch(files: MunFile[], query: string): SearchResult[] {
   if (!q) return [];
 
   const results: SearchResult[] = [];
-  const queryWords = q.split(/\s+/).filter(w => w.length > 1);
+  const filteredWords = q.split(/\s+/).filter(w => w.length > 1);
+  const queryWords = filteredWords.length > 0 ? filteredWords : [q];
 
   files.forEach(file => {
     if (file.content.length > 500000) return;
@@ -38,12 +39,14 @@ export function performSearch(files: MunFile[], query: string): SearchResult[] {
 }
 
 export function highlightMatch(text: string, words: string[]): string {
-  let result = escapeHtml(text);
-  words.forEach(w => {
-    const re = new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
-    result = result.replace(re, '<mark class="match">$1</mark>');
-  });
-  return result;
+  const result = escapeHtml(text);
+  const validWords = words.filter(Boolean);
+  if (validWords.length === 0) return result;
+  const pattern = validWords
+    .map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+    .join('|');
+  const re = new RegExp(`(${pattern})`, 'gi');
+  return result.replace(re, '<mark class="match">$1</mark>');
 }
 
 function escapeHtml(text: string): string {

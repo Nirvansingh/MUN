@@ -59,7 +59,10 @@ function extractLinesAfter(lines: string[], marker: string, maxLines = 20): stri
   let found = false;
   for (const line of lines) {
     const t = line.trim();
-    if (!t) return results;
+    if (!t) {
+      if (found && results.length > 0) break;
+      continue;
+    }
     if (!found && t.toUpperCase().includes(marker.toUpperCase())) {
       found = true;
       continue;
